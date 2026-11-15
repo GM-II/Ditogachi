@@ -1,4 +1,4 @@
-# Ditogachi
+# Ditogachi    <img src="Ditogachi's_OSHWA_Certification_s.svg" width="8%">
 
 <p align="center">
 <img src="Complements/System_Photos/ditogachi.png" >
