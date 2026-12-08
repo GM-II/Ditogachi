@@ -1,4 +1,5 @@
-# Ditogachi    <img src="Ditogachi's_OSHWA_Certification_s.svg" width="8%">
+# Ditogachi    <img src="Ditogachi's_OSHWA_Certification_s.svg" width="8%"> [![DOI](https://zenodo.org/badge/github/1245478513.svg)](https://doi.org/10.5281/zenodo.24964163)
+
 
 <p align="center">
 <img src="Complements/System_Photos/ditogachi.png" >
